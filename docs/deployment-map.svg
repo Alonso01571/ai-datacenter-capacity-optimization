@@ -198,7 +198,7 @@
 <text x="477" y="451" class="label">US.E</text>
 <path d="M273.1,518.4 L281.1,528.4" stroke="#7692a8" stroke-width=".85"/>
 <circle cx="273.1" cy="518.4" r="5" fill="#086d66" stroke="#086d66" stroke-width="2"/>
-<text x="284" y="532" class="label">DAL · 10</text>
+<text x="284" y="532" class="label">DAL · 12</text>
 <path d="M388.5,461.5 L395.5,438.5" stroke="#7692a8" stroke-width=".85"/>
 <circle cx="388.5" cy="461.5" r="5" fill="#086d66" stroke="#086d66" stroke-width="2"/>
 <text x="399" y="443" class="label">COL · 4</text>
@@ -244,7 +244,7 @@
 <text x="907" y="478" class="label">GE</text>
 <path d="M706.9,540.0 L715.9,528.0" stroke="#7692a8" stroke-width=".85"/>
 <circle cx="706.9" cy="540.0" r="5" fill="#086d66" stroke="#086d66" stroke-width="2"/>
-<text x="719" y="532" class="label">MAD · 11</text>
+<text x="719" y="532" class="label">MAD · 9</text>
 <path d="M801.1,457.9 L808.1,470.9" stroke="#7692a8" stroke-width=".85"/>
 <circle cx="801.1" cy="457.9" r="5" fill="#fff" stroke="#506f8d" stroke-width="2"/>
 <text x="811" y="475" class="label">PAR</text>
