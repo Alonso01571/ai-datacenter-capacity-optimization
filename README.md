@@ -31,3 +31,7 @@ jupyter notebook Proyecto_Final_Optimizacion.ipynb
 ```
 
 Run the cells in order. All case data are embedded in the notebook. This is a classroom case study, with no claim of affiliation with OpenAI.
+
+## Authors
+
+Miguel Pajuelo and Alonso Bernabé.
